@@ -1,2 +1,2 @@
 - Device Connect API Specification
-  - Battery
+  - [[Battery|Battery-Profile]]
