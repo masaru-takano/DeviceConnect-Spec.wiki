@@ -1,2 +1,2 @@
-目次
+## 目次
 - [[Battery|Battery-Profile]]
