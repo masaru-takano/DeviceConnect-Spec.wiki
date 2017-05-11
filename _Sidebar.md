@@ -1,2 +1,4 @@
 - [[Device Connect API Specification|Device-Connect-API-Specification]]
   - [[Battery|Battery-Profile]]
+  - [[Canvas|Canvas-Profile]]
+  - [[DeviceOrientation|DeviceOrientation-Profile]]
