@@ -1,5 +1,5 @@
 ## 概要
-
+DeviceConnectシステム上のサービス検索機能を提供するAPI。
 
 ## 目次
 <table>

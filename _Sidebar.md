@@ -13,7 +13,6 @@
   - [[EchonetLite|EchonetLite]]
   - [[File|File]]
   - [[FileDescriptor|FileDescriptor]]
-  - [[Files|Files]]
   - [[Geolocation|Geolocation]]
   - [[Gpio|Gpio]]
   - [[Health|Health]]

@@ -16,7 +16,6 @@
         <tr><td>[[EchonetLite|EchonetLite]]</td><td>スマートデバイスがサポートしているECHONET Lite 機器オブジェクトプロパティの設定内容を操作する。</td></tr>
         <tr><td>[[File|File]]</td><td>スマートデバイスに対してのファイル操作機能を提供するAPI。</td></tr>
         <tr><td>[[FileDescriptor|FileDescriptor]]</td><td>スマートフォンまたは周辺機器から他方のスマートデバイスに対してのファイルディスクリプタ操作機能を提供するAPI。</td></tr>
-        <tr><td>[[Files|Files]]</td><td>各デバイスプラグインが持っているファイルにアクセスするためのAPI。&lt;br&gt;Javascriptからは、バイナリを直接操作することができない。その為にURIという形にして返却することになる。&lt;br&gt;その為にFile Receive APIでファイルを取得する際には、Filesプロファイルを経由して取得できるURIにしている。&lt;br&gt;例えば、Javascriptでは、取得したURIが画像の場合には、imgタグのsrcに設定して画像を表示する。&lt;br&gt;テキストの場合には、XMLHttpRequestでテキストを取得する。</td></tr>
         <tr><td>[[Geolocation|Geolocation]]</td><td>スマートデバイスの位置情報機能を提供するAPI。</td></tr>
         <tr><td>[[Gpio|Gpio]]</td><td>General Purpose Input/Output（汎用入出力）にアクセスする機能を提供するProfile。</td></tr>
         <tr><td>[[Health|Health]]</td><td>ヘルスケア関連のデバイスから通知されるイベントを受信するAPI.</td></tr>
@@ -36,8 +35,8 @@
         <tr><td>[[PowerMeter|PowerMeter]]</td><td>スマートデバイスが計測した電力を取得する機能を提供するAPI。</td></tr>
         <tr><td>[[Proximity|Proximity]]</td><td>スマートデバイスの近接センサーの物/人の検知を通知するAPI。</td></tr>
         <tr><td>[[RemoteController|RemoteController]]</td><td>スマートデバイスが保持する赤外線などの信号の送受信機能を提供するAPI。</td></tr>
-        <tr><td>[[ServiceInformation|ServiceInformation]]</td><td></td></tr>
-        <tr><td>[[Servicediscovery|Servicediscovery]]</td><td></td></tr>
+        <tr><td>[[ServiceInformation|ServiceInformation]]</td><td>DeviceConnectシステム上のサービス検索機能を提供するAPI。</td></tr>
+        <tr><td>[[Servicediscovery|Servicediscovery]]</td><td>DeviceConnectシステム上のサービス検索機能を提供するAPI。</td></tr>
         <tr><td>[[Setting|Setting]]</td><td>スマートデバイスの各種設定状態の取得および設定機能を提供するプロファイル。</td></tr>
         <tr><td>[[Sphero|Sphero]]</td><td>Spheroに搭載されているセンサーの値を通知するプロファイル。</td></tr>
         <tr><td>[[StressEstimation|StressEstimation]]</td><td>ストレス推定のイベントを通知するプロファイル。</td></tr>
