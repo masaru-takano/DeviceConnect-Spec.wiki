@@ -11,11 +11,11 @@
         <tr><td><a href="#get--gotapi-battery-dischargingtime">GET /gotapi/battery/dischargingTime</a></td><td>スマートデバイスの放電完了時間を取得する。</td></tr>
         <tr><td><a href="#get--gotapi-battery-level">GET /gotapi/battery/level</a></td><td>スマートデバイスのバッテリー残量を取得する。</td></tr>
         <tr><td><a href="#get--gotapi-battery-onbatterychange">GET /gotapi/battery/onBatteryChange</a></td><td>スマートデバイスのバッテリー状態変化通知イベントを取得する。</td></tr>
-        <tr><td><a href="#delete--gotapi-battery-onbatterychange">DELETE /gotapi/battery/onBatteryChange</a></td><td>当該イベントの通知を停止する。</td></tr>
         <tr><td><a href="#put--gotapi-battery-onbatterychange">PUT /gotapi/battery/onBatteryChange</a></td><td>スマートデバイスのバッテリーの状態が変化したことを通知する。</td></tr>
+        <tr><td><a href="#delete--gotapi-battery-onbatterychange">DELETE /gotapi/battery/onBatteryChange</a></td><td>当該イベントの通知を停止する。</td></tr>
         <tr><td><a href="#get--gotapi-battery-onchargingchange">GET /gotapi/battery/onChargingChange</a></td><td>スマートデバイスのバッテリー充電状態変化通知イベントを取得する。</td></tr>
-        <tr><td><a href="#delete--gotapi-battery-onchargingchange">DELETE /gotapi/battery/onChargingChange</a></td><td>当該イベントの通知を停止する。</td></tr>
         <tr><td><a href="#put--gotapi-battery-onchargingchange">PUT /gotapi/battery/onChargingChange</a></td><td>スマートフォンもしくは周辺機器へ他方のスマートデバイスのバッテリーの充電状態が変化したことを通知する。</td></tr>
+        <tr><td><a href="#delete--gotapi-battery-onchargingchange">DELETE /gotapi/battery/onChargingChange</a></td><td>当該イベントの通知を停止する。</td></tr>
     </tbody>
 </table>
 
@@ -253,40 +253,6 @@ one-shot
   }
 }</pre>
 
-## <a name="delete--gotapi-battery-onbatterychange">DELETE /gotapi/battery/onBatteryChange</a>
-
-### 種別
-event
-
-### 概要
-当該イベントの通知を停止する。
-
-### リクエスト
-<table>
-    <tbody>
-        <tr><th>物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
-        <tr><td>serviceId</td><td>string</td><td>Yes</td><td>サービスID。取得対象スマートデバイス</td></tr>
-    </tbody>
-</table>
-
-### レスポンス
-<table>
-    <tbody>
-        <tr><th colspan="1">物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
-        <tr><td colspan="1">result</td><td>integer</td><td>Yes</td><td>0:正常応答<br>0以外:異常応答</td></tr>
-        <tr><td colspan="1">product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
-        <tr><td colspan="1">version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
-        <tr><td colspan="1">hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
-    </tbody>
-</table>
-
-### レスポンスサンプル
-<pre>{
-  "result" : 0,
-  "product" : "Example System",
-  "version" : "1.0.0"
-}</pre>
-
 ## <a name="put--gotapi-battery-onbatterychange">PUT /gotapi/battery/onBatteryChange</a>
 
 ### 種別
@@ -351,6 +317,40 @@ event
   }
 }</pre>
 
+## <a name="delete--gotapi-battery-onbatterychange">DELETE /gotapi/battery/onBatteryChange</a>
+
+### 種別
+event
+
+### 概要
+当該イベントの通知を停止する。
+
+### リクエスト
+<table>
+    <tbody>
+        <tr><th>物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
+        <tr><td>serviceId</td><td>string</td><td>Yes</td><td>サービスID。取得対象スマートデバイス</td></tr>
+    </tbody>
+</table>
+
+### レスポンス
+<table>
+    <tbody>
+        <tr><th colspan="1">物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
+        <tr><td colspan="1">result</td><td>integer</td><td>Yes</td><td>0:正常応答<br>0以外:異常応答</td></tr>
+        <tr><td colspan="1">product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
+        <tr><td colspan="1">version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
+        <tr><td colspan="1">hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+    </tbody>
+</table>
+
+### レスポンスサンプル
+<pre>{
+  "result" : 0,
+  "product" : "Example System",
+  "version" : "1.0.0"
+}</pre>
+
 ## <a name="get--gotapi-battery-onchargingchange">GET /gotapi/battery/onChargingChange</a>
 
 ### 種別
@@ -390,40 +390,6 @@ one-shot
   "battery" : {
     "charging" : true
   }
-}</pre>
-
-## <a name="delete--gotapi-battery-onchargingchange">DELETE /gotapi/battery/onChargingChange</a>
-
-### 種別
-event
-
-### 概要
-当該イベントの通知を停止する。
-
-### リクエスト
-<table>
-    <tbody>
-        <tr><th>物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
-        <tr><td>serviceId</td><td>string</td><td>Yes</td><td>サービスID。取得対象スマートデバイス</td></tr>
-    </tbody>
-</table>
-
-### レスポンス
-<table>
-    <tbody>
-        <tr><th colspan="1">物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
-        <tr><td colspan="1">result</td><td>integer</td><td>Yes</td><td>0:正常応答<br>0以外:異常応答</td></tr>
-        <tr><td colspan="1">product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
-        <tr><td colspan="1">version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
-        <tr><td colspan="1">hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
-    </tbody>
-</table>
-
-### レスポンスサンプル
-<pre>{
-  "result" : 0,
-  "product" : "Example System",
-  "version" : "1.0.0"
 }</pre>
 
 ## <a name="put--gotapi-battery-onchargingchange">PUT /gotapi/battery/onChargingChange</a>
@@ -484,4 +450,38 @@ event
   "battery" : {
     "charging" : true
   }
+}</pre>
+
+## <a name="delete--gotapi-battery-onchargingchange">DELETE /gotapi/battery/onChargingChange</a>
+
+### 種別
+event
+
+### 概要
+当該イベントの通知を停止する。
+
+### リクエスト
+<table>
+    <tbody>
+        <tr><th>物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
+        <tr><td>serviceId</td><td>string</td><td>Yes</td><td>サービスID。取得対象スマートデバイス</td></tr>
+    </tbody>
+</table>
+
+### レスポンス
+<table>
+    <tbody>
+        <tr><th colspan="1">物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
+        <tr><td colspan="1">result</td><td>integer</td><td>Yes</td><td>0:正常応答<br>0以外:異常応答</td></tr>
+        <tr><td colspan="1">product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
+        <tr><td colspan="1">version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
+        <tr><td colspan="1">hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+    </tbody>
+</table>
+
+### レスポンスサンプル
+<pre>{
+  "result" : 0,
+  "product" : "Example System",
+  "version" : "1.0.0"
 }</pre>
